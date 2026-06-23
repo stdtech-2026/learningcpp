@@ -1932,4 +1932,5 @@
 using namespace std;
 int main(){
   cout <<"alikhan,,,,,,,will print on the screen" <<endl;
+  return 0;
 }
